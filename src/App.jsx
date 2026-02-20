@@ -1,10 +1,8 @@
-import Login from './pages/Login'
-import TodoList from './pages/TodoList'
-function App() {
+import { RouterProvider } from "react-router";
+import mainRouter from "./router/mainRouter";
 
-  return (
-    <TodoList />
-  )
+function App() {
+  return <RouterProvider router={mainRouter} />;
 }
 
-export default App
+export default App;
